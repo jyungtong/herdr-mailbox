@@ -1,0 +1,9 @@
+# Local mailbox contents must never be committed or published.
+/inbox/lead/*.md
+/acks/lead/*.json
+/inbox/lead/.*.tmp
+/acks/lead/.*.tmp
+
+# Python-generated files.
+__pycache__/
+*.py[cod]
